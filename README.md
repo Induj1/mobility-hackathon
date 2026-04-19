@@ -1,8 +1,8 @@
-# Mobility Hackathon — Secure OTA & Trust Platform
+# Mobility Hackathon Secure OTA & Trust Platform
 
 This repository is a **multi-surface mobility security demo**: a **FastAPI** backend that simulates signed firmware distribution, multi-node ledger events, presenter-driven attacks, and **WebSocket** broadcasts; a **Flutter** in-vehicle infotainment client with a full OTA validation UI; and a second **Flutter** companion app focused on trust scoring, alerts, and NFC-gated flows. Together they illustrate **zero-trust style verification** (hash, signature, version policy) and **live fleet storytelling** for hackathons and workshops.
 
-### In plain English — what we built
+### In plain English what we built
 
 Modern cars are partly **computers on wheels**. They get **over-the-air (OTA) “updates”**—new software delivered from the internet—just like your phone. That is convenient, but it also means a **fake or tampered update** could, in the real world, cause serious harm if the vehicle blindly installed it.
 
