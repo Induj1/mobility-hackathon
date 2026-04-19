@@ -1,0 +1,28 @@
+name: trustchain_x
+description: TRUSTCHAIN X — Vehicle Security Companion
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  http: ^1.2.1
+  provider: ^6.1.2
+  google_fonts: ^6.1.0
+  intl: ^0.19.0
+  web_socket_channel: ^2.4.0
+  nfc_manager: ^3.3.0
+  crypto: ^3.0.6
+  cryptography: ^2.7.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true

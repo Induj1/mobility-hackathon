@@ -1,0 +1,8 @@
+# Copy from `assets/env.example` and fill in locally. Do not commit real API keys to a public repo.
+OPENWEATHER_API_KEY=
+
+# Your live backend (ngrok or deployed host). Required when the baked-in demo URL is dead.
+# WebSocket defaults to wss://<same-host>/ws (or ws:// for http://).
+BACKEND_BASE_URL=https://your-tunnel.ngrok-free.app
+# Optional explicit socket URL:
+# WEBSOCKET_URL=wss://your-tunnel.ngrok-free.app/ws

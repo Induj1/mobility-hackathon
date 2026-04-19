@@ -1,0 +1,78 @@
+# --- Secrets & local configuration ---
+.env
+.env.*
+!.env.example
+!.**/env.example
+
+# Flutter: keep `assets/env` tracked when present (needed for web asset bundle per project docs).
+# Ignore only project-root or stray copies if you add them outside assets.
+backend/.env
+/Car Dashboard/.env
+/mythos mobile app/trustchain_x/.env
+
+# --- Backend: generated crypto material & mutable ledger ---
+# Keys are created on first `uvicorn` run; never publish private key material.
+backend/keys/
+backend/ledger/*.json
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+ENV/
+env/
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+*.egg
+
+# --- Flutter / Dart (all subprojects) ---
+**/.dart_tool/
+**/build/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/pubspec.lock.bak
+
+# Flutter ephemeral / platform
+**/ios/Pods/
+**/ios/.symlinks/
+**/ios/Flutter/Flutter.podspec
+**/macos/Flutter/ephemeral/
+**/windows/flutter/ephemeral/
+**/linux/flutter/ephemeral/
+
+# --- Android ---
+**/android/.gradle/
+**/android/local.properties
+**/android/**/captures/
+**/*.jks
+**/*.keystore
+**/*.apk
+**/*.aab
+
+# --- IDE & OS ---
+.idea/
+*.iml
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# --- Logs & temp ---
+*.log
+*.tmp
+*.temp
+.cache/
+
+# --- Node (if added later) ---
+node_modules/

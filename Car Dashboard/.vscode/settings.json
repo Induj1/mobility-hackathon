@@ -1,0 +1,12 @@
+{
+  // Cuts down WipError -32000 / "Cannot find context with specified id" spam in the
+  // debug console after hot restart on Flutter web (IDE probes a stale Chrome context).
+  "dart.openDevTools": "never",
+  "dart.devToolsLocation": {
+    "default": "external",
+    "inspector": "external"
+  },
+  "dart.showInspectorNotificationsForWidgetErrors": false,
+  // Avoid eager DevTools VM connection; reduces AppInspector racing Chrome after reload.
+  "dart.shareDevToolsWithFlutter": false
+}
