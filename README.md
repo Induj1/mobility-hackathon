@@ -2,6 +2,16 @@
 
 This repository is a **multi-surface mobility security demo**: a **FastAPI** backend that simulates signed firmware distribution, multi-node ledger events, presenter-driven attacks, and **WebSocket** broadcasts; a **Flutter** in-vehicle infotainment client with a full OTA validation UI; and a second **Flutter** companion app focused on trust scoring, alerts, and NFC-gated flows. Together they illustrate **zero-trust style verification** (hash, signature, version policy) and **live fleet storytelling** for hackathons and workshops.
 
+### In plain English — what we built
+
+Modern cars are partly **computers on wheels**. They get **over-the-air (OTA) “updates”**—new software delivered from the internet—just like your phone. That is convenient, but it also means a **fake or tampered update** could, in the real world, cause serious harm if the vehicle blindly installed it.
+
+**What we did** is build a **storytelling demo**, not a real car ECU: a **central server** pretends to be the manufacturer’s update system, and two **apps** pretend to be (1) the **screen inside the car** and (2) a **phone in the owner’s pocket**. You can run a **live presentation** where someone “sends” a good update and everyone sees a **happy path** (download, checks, success), then someone sends a **bad or sneaky update** and the same screens show a **blocked update** and **clear warnings**—so the audience understands *why* the vehicle refused to trust the file.
+
+We also layered in **extras an audience can feel**: **door animations** on the car picture (someone “opens” a door from a demo console), **optional tap-your-phone NFC** so only the right vehicle context gets an install, a **trust score** and **activity-style log** on the companion app, and a **ledger-style** record on the server so “what happened” is not only on one screen. **Cryptography** in the project is **real math in a simplified pipeline** (fingerprints of files, digital signatures, version rules)—enough to show the *idea* that **the car checks the update instead of trusting whoever sent it**.
+
+**Bottom line for a non-technical reader:** we built a **coherent mini platform** that shows, in one room, how **connected mobility** can still **default to “verify, then install”** instead of **“trust the network.”**
+
 ---
 
 ## What You Get
