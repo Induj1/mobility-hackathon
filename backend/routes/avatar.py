@@ -573,7 +573,7 @@ const COMMANDS = [
 ];
 
 function matchCommand(text) {
-  const s = text.toLowerCase().replace(/[^a-z ]/g, ' ').replace(/\s+/g, ' ').trim();
+  const s = text.toLowerCase().replace(/[^a-z ]/g, ' ').replace(/ +/g, ' ').trim();
   const wordCount = s.split(' ').filter(Boolean).length;
   // Hallucinations are long sentences; commands are ≤8 words
   if (wordCount > 8) return null;
